@@ -305,3 +305,5 @@ git log --oneline --graph –all
 <img width="413" height="100" alt="image" src="https://github.com/user-attachments/assets/6755b5bc-3b05-4ba9-a89a-d6ec8e0e40af" />
 <img width="543" height="163" alt="image" src="https://github.com/user-attachments/assets/73a342d4-a3f2-4776-a9d2-66d32336b6de" />
 
+## оценка 5 ##
+часть отчёта куда-то пропала, когда чистил гитхаб от мусора😭
