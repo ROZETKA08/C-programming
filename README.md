@@ -1,0 +1,28 @@
+# Программирование на C #
+
+Добро пожаловать в мой репозиторий по программированию на языке C!
+
+Здесь собраны лабораторные работы, выполненные в рамках учебной программы первого курса **СибГУТИ**.
+
+### 📚 Изучаемые темы ###
+
+- [Ввод с клавиатуры и условия](https://github.com/ROZETKA08/C-programming/tree/main/lab1_Keyboard%20input.%20Conditions)
+- [Циклы](https://github.com/ROZETKA08/C-programming/tree/main/lab2_Loops)
+- [Функции ч.1](https://github.com/ROZETKA08/C-programming/tree/main/lab3_Functions%20p.1)
+- [Битовые операции](https://github.com/ROZETKA08/C-programming/tree/main/lab4_Bitwise%20ops)
+- [Массивы. Матрицы. Строки](https://github.com/ROZETKA08/C-programming/tree/main/lab5_Arrays.%20Matrix.%20Strings)
+- [Указатели](https://github.com/ROZETKA08/C-programming/tree/main/lab6_Pointers)
+- [Функции ч.2](https://github.com/ROZETKA08/C-programming/tree/main/lab7_Functions%20p.2)
+- [Препроцессор](https://github.com/ROZETKA08/C-programming/tree/main/lab8_Preprocessor)
+- [Система контроля версий](https://github.com/ROZETKA08/C-programming/tree/main/lab9_git)
+- [Структуры и объединения. Многофайловые проекты]() (в разработке...🧑🏻‍💻)
+
+### 💻 Среда разработки
+
+В качестве основной рабочей среды используется **MacBook под управлением macOS**.
+
+В репозитории могут встречаться файлы `.DS_Store` - это скрытые системные файлы macOS, которые автоматически создаются Finder для хранения настроек отображения папок (например, расположения значков и параметров просмотра).
+
+Они не относятся к лабораторным работам и присутствуют в репозитории исключительно вследствие особенностей файловой системы macOS.
+
+<img width="480" height="480" alt="Pixel Downloading GIF by Dominic Ewan" src="https://github.com/user-attachments/assets/28278aed-fb1b-4fc6-9eaf-5bf926dcebbc" />
