@@ -18,7 +18,7 @@
 - [Функции ч.2](https://github.com/ROZETKA08/C-programming/tree/main/lab7_Functions%20p.2)
 - [Препроцессор](https://github.com/ROZETKA08/C-programming/tree/main/lab8_Preprocessor)
 - [Система контроля версий](https://github.com/ROZETKA08/C-programming/tree/main/lab9_git)
-- [Структуры и объединения. Многофайловые проекты]() (в разработке...🧑🏻‍💻)
+- [Структуры и объединения. Многофайловые проекты](https://github.com/ROZETKA08/Arkanoid_Lab10)
 
 ### 🌿 Ветки репозитория ###
 
